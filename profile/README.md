@@ -29,7 +29,8 @@
 </table>
 
 <p align="center">
+  <img alt="Dockmar, a pixel otter with a blue knit cap and yellow dungarees, waves" src="images/dockmar.gif" height="104">
   <img alt="Helpmut, a pixel otter with a red scarf, waves" src="images/helpmut.gif" height="96">
   <br>
-  Helpmut lives in Feierabend and visits Dockhand.
+  Dockmar lives in Dockhand, Helpmut in Feierabend. They like to visit each other.
 </p>
