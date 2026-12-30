@@ -9,7 +9,7 @@
 
 <table align="center">
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/otterwerk/dockhand"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="images/dockhand-logo-dark.svg">
         <img alt="Dockhand" src="images/dockhand-logo-light.svg" height="36">
@@ -17,7 +17,7 @@
       <br><br>
       Your everyday things on a few keys: on a stream deck, your screen or a macro pad.
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/otterwerk/feierabend"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="images/feierabend-logo-dark.svg">
         <img alt="Feierabend" src="images/feierabend-logo-light.svg" height="36">
@@ -25,12 +25,21 @@
       <br><br>
       Tracks your work time and tells you when to go home.
     </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/otterwerk/Pensum"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="images/pensum-logo-dark.svg">
+        <img alt="Pensum" src="images/pensum-logo-light.svg" height="36">
+      </picture></a>
+      <br><br>
+      A calm planner for people who work with Azure DevOps.
+    </td>
   </tr>
 </table>
 
 <p align="center">
   <img alt="Dockmar, a pixel otter with a blue knit cap and yellow dungarees, waves" src="images/dockmar.gif" height="104">
   <img alt="Helpmut, a pixel otter with a cardigan, red scarf and slippers, waves" src="images/helpmut.gif" height="96">
+  <img alt="Calmilla, a pixel otter in a sage pinafore with a chamomile flower, waves" src="images/calmilla.gif" height="104">
   <br>
-  Dockmar lives in Dockhand, Helpmut in Feierabend. They like to visit each other.
+  Dockmar lives in Dockhand, Helpmut in Feierabend, Calmilla in Pensum. They like to visit each other.
 </p>
