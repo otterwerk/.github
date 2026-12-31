@@ -33,7 +33,7 @@
         <img alt="Pensum" src="images/pensum-logo-light.svg" height="36">
       </picture></a>
       <br><br>
-      A calm planner for people who work with Azure DevOps.
+      A calm planner that never puts more on your day than fits.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/otterwerk/Treetop"><picture>
